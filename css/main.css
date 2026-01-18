@@ -1,0 +1,1142 @@
+:root {
+  font-size : 100%;
+  font-family : system-ui, sans-serif;
+  scroll-behavior : smooth;
+}
+* , *::before , *::after {
+  margin : 0;
+  padding : 0;
+  border : 0;
+  box-sizing : border-box;
+  vertical-align : baseline;
+}
+*::before , *::after {
+  display : block;
+}
+img , picture , video , iframe , figure , canvas {
+  max-width : 100%;
+  display : block;
+  width : 100%;
+  height : initial;
+  object-fit : cover;
+  object-position : center center;
+}
+a {
+  display : block;
+  text-decoration : none;
+  color : inherit;
+  font :  inherit;
+}
+p a {
+  display : inline;
+}
+li , menu, summary {
+  list-style-type : none;
+}
+ol {
+  counter-reset : revert;
+}
+h1 , h2 , h3 , h4 , h5 , h6 , p , span , a , strong , blockquote , i , b , u , em , pre , code , mark , del {
+  font :  inherit;
+  line-height :  1em;
+  text-decoration :  none;
+  color : inherit;
+  overflow-wrap : break-word;
+  text-wrap : pretty;
+}
+mark {
+  background-color : transparent;
+}
+blockquote::before , blockquote::after , q::before , q::after {
+  content : none;
+}
+form , input , textarea , select , button , label {
+  font :  inherit;
+  hyphens : auto;
+  background-color : transparent;
+  color : inherit;
+  display : block;
+  appearance : none;
+}
+fieldset {
+  border : none;
+}
+::placeholder {
+  color : unset;
+}
+button , label {
+  cursor : pointer;
+}
+table , tr , td , th , tbody , thead , tfoot {
+  border-collapse : collapse;
+  border-spacing : 0;
+  font : inherit;
+}
+svg {
+  width : 100%;
+  height : initial;
+  display : block;
+  fill : currentColor;
+}
+body {
+  min-height : 100vh;
+  line-height : 1.5em;
+  color : inherit;
+  hyphens : auto;
+  -webkit-font-smoothing : antialiased;
+  -moz-osx-font-smoothing : grayscale;
+}
+
+/* General */
+.Body-container{
+  background-color: rgb(0, 0, 59);
+  min-height: 100vh;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+/* Utilities */
+.u-width_100{
+  width: 100%;
+}
+.u-flex_row{
+  display: flex;
+  flex-flow: row;
+}
+.u-flex_column{
+  display: flex;
+  flex-flow: column nowrap;
+}
+.u-back_color_orange{
+  background-color: rgb(255, 99, 42);
+}
+.u-back_color_blue{
+  background-color: rgb(5, 128, 229);
+}
+.u-grid{
+  display: grid;
+}
+.u-bold{
+  font-weight: bold;
+}
+
+/* Web */
+/* Nav */
+.Body-nav{
+  width: 100%;
+  /* background-color: blue; */
+
+  padding: .625rem 1.25rem;
+
+  border-bottom: 1px solid rgba(211, 211, 211, 0.286);
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.Nav-logo{
+  width: 100px;
+  min-height: 6.25rem;
+  /* background-color: orange; */
+}
+.Nav-logo svg{
+  fill: lightgray;
+
+  cursor: pointer;
+}
+.Nav-logo svg:hover{
+  transform: scale(1.3);
+  transition: all .5s ease;
+}
+.Nav-menus{
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: .9375rem;
+}
+.Nav-button{
+  color: lightgray;
+}
+.isDropdown{
+  background-color: white;
+  display: grid !important;
+  grid-template-columns: repeat(1, 1fr);
+
+  border: .125rem solid black;
+
+  text-align: center;
+
+  position: absolute;
+  right: .3125rem;
+  top: 6.25rem;
+}
+.isDropdown li{
+  padding: .3125rem;
+
+  color: black;
+}
+.Nav-li{
+  font-size: 1.2em;
+
+  color: lightgray;
+}
+.Nav-li:hover{
+  transform: scale(1.1);
+  transition: all .5s ease;
+}
+.Nav-button{
+  font-size: 1.2em;
+  display: none;
+}
+@media(max-width:500px){
+  .Nav-menus{
+    display: none;
+  }
+  .Nav-button{
+    display: flex;
+  }
+}
+/* Intro */
+.Body-h1{
+  font-size: 5em;
+
+  text-align: center;
+  color: lightgray;
+}
+.Body-intro{
+  width: 100%;
+  min-height: 31.25rem;
+
+  background-color: lightcoral;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+
+  background-image: url(../assets/images/galaxia1.webp);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.Intro-h2{
+  font-size: 4em;
+  text-align: center;
+
+  color: rgb(40, 158, 243);
+}
+.Intro-p{
+  max-width: 60%;
+
+  font-size: 1.2em;
+  color: lightgray;
+
+  text-align: center;
+}
+
+/* Games */
+.Body-games{
+  width: 100%;
+  background-color: rgb(19, 1, 48);
+
+  padding: 1.25rem;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.875rem;
+}
+.Games-h2{
+  font-size: 3em;
+  color: lightgray;
+}
+.Games-p{
+  max-width: 70%;
+
+  text-align: center;
+  color: rgba(211, 211, 211, 0.537);
+}
+.Games-ul{
+  width: 90%;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+@media(max-width:1150px){
+  .Games-ul{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media(max-width:600px){
+  .Games-ul{
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.Games-li{
+  width: 100%;
+  background-color: rgb(9, 1, 22);
+
+  padding: 1.25rem;
+
+  border-radius: .625rem;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: .625rem;
+}
+.Games-info{
+  width: 100%;
+  /* background-color: blue; */
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+.Games-h3{
+  font-size: 1.5em;
+
+  color: lightgray;
+}
+.Games-span{
+  font-size: 3em;
+  color: goldenrod;
+}
+.Games-button{
+  padding: .625rem 1.25rem;
+  border-radius: 10px;
+  background: rgb(223, 160, 11);
+  box-shadow: inset 8px 8px 12px rgb(223, 160, 11),
+                inset -8px -8px 12px rgb(128, 90, 0);
+  color: rgb(128, 90, 0);
+}
+.Games-button:active{
+  box-shadow: inset 5px 5px 10px rgb(128, 90, 0),
+              inset -5px -5px 10px rgb(223, 160, 11);
+}
+.isHidden{
+  display: none;
+}
+
+
+
+
+
+
+/* Nintendo */
+.Container-nintendo{
+  /* background-color: red; */
+
+  padding: 1.25rem 0;
+
+  justify-content: center;
+  align-items: center;
+}
+.Nintendo-console{
+  width: 90%;
+  min-height: 34.375rem;
+  background-color: rgb(17, 17, 17);
+
+  border-radius: 5rem;
+
+  justify-content: space-between;
+  align-items: stretch;
+}
+.Joicon{
+  width: 15%;
+  min-height: 34.375rem;
+  background-color: rgb(40, 40, 40);
+
+  padding: 1.25rem .625rem;
+
+  justify-content: space-between;
+  align-items: center;
+}
+@media(max-width:1030px){
+  .Joicon{
+    width: 20%;
+  }
+}
+.Console-joicon_left{
+  border-radius: 5rem 0 0 5rem;
+}
+.Console-joicon_right{
+  border-radius: 0 5rem 5rem 0;
+}
+.Joicon-minus{
+  width: 100%;
+  min-height: 1.25rem;
+  /* background-color: orange; */
+
+  justify-content: end;
+  align-items: center;
+}
+.minus{
+  width: 15%;
+  min-height: .625rem;
+  background-color: rgb(46, 46, 46);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5),
+    -1px -1px 0px rgba(255, 255, 255, 0.1);
+
+  cursor: pointer;
+}
+.minus:active{
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.6),
+    inset -1px -1px 2px rgba(255, 255, 255, 0.05);
+  }
+.Joicon-joistick{
+  width: 6.25rem;
+  height: 6.25rem;
+  /* background-color: orange; */
+
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+}
+.Joistick-up{
+  width: 5rem;
+  height: 5rem;
+  background-color: rgb(44, 43, 43);
+
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  box-shadow: 0 .25rem .5rem .125rem black;
+}
+.Joistick-circle{
+  width: 3.4375rem;
+  height: 3.4375rem;
+
+  border: 2px solid #4a4a4a;
+  border-radius: 50%;
+}
+@media(max-width:1030px){
+  .Joicon-joistick{
+    width: 5rem;
+    height: 5rem;
+  }
+  .Joistick-up{
+    width: 3.75rem;
+    height: 3.75rem;
+  }
+  .Joistick-circle{
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+.Joicon-buttons{
+  /* background-color: blue; */
+
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+
+  transform: rotate(45deg);
+}
+@media(max-width:950px){
+  .Joicon-buttons{
+    gap: .625rem;
+  }
+}
+.Joicon-buttons li{
+  background-color: rgb(46, 46, 46);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5),
+    -1px -1px 0px rgba(255, 255, 255, 0.1);
+
+  color: #4a4a4a;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+.Joicon-buttons li:active{
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.6),
+    inset -1px -1px 2px rgba(255, 255, 255, 0.05);
+}
+.Joicon-button{
+  width: 1.875rem;
+  min-height: 1.875rem;
+
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  transform: rotate(-45deg);
+}
+.Joicon-buttons li svg{
+  fill: #4a4a4a;
+}
+.Joicon-capture{
+  width: 100%;
+  min-height: 1.875rem;
+  /* background-color: orange; */
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: end;
+  align-items: center;
+}
+.Capture-but{
+  width: 1.875rem;
+  min-height: 1.875rem;
+  background-color: rgb(46, 46, 46);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5),
+    -1px -1px 0px rgba(255, 255, 255, 0.1);
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+.Capture-but:active{
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.6),
+    inset -1px -1px 2px rgba(255, 255, 255, 0.05);
+}
+.Capture-circle{
+  width: 1.4375rem;
+  min-height: 23px;
+  background-color: rgb(46, 46, 46);
+  box-shadow: inset 3px 5px rgba(0, 0, 0, 0.5),
+    inset -1px 0px rgba(255, 255, 255, 0.1);
+
+  border-radius: 50%;
+}
+.Console-screen{
+  width: 100%;
+  min-height: 34.375rem;
+  background-color: rgb(238, 238, 238);
+
+  border: .3125rem solid black;
+
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 80px;
+
+  position: relative;
+}
+.Screen-start{
+  width: 100%;
+  min-height: 33.75rem;
+  background-color: rgb(238, 238, 238);
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.875rem;
+
+  position: absolute;
+}
+.Screen-h1{
+  font-size: 5em;
+
+  text-align: center;
+}
+.Screen-span{
+  color: gray;
+}
+.Screen-button{
+  padding: .625rem 1.25rem;
+  color: rgb(78, 78, 78);
+
+  border: 2px solid rgb(78, 78, 78);
+
+  animation: gettingGray 1.5s infinite alternate;
+}
+.Screen-upside_info{
+  width: 100%;
+  min-height: 50px;
+
+  padding: .625rem;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.Upside_info-user{
+  width: 2.5rem;
+  min-height: 2.5rem;
+}
+.Upside_info-container{
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: .625rem;
+}
+.Upside_info-wifi, 
+.Upside_info-battery{
+  width: 1.875rem;
+  min-height: 1.875rem;
+}
+.Screen-upside_info svg{
+  fill: gray;
+}
+.Screen-menus{
+  width: 100%;
+  min-height: 18.75rem;
+  /* background-color: yellow; */
+
+  padding: 0 1.25rem;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: .9375rem;
+}
+@media(max-width: 1000px){
+  .Screen-menus{
+    padding: 0 .625rem;
+  }
+}
+@media(max-width:600px){
+  .Nintendo-console{
+    min-height: auto;
+  }
+  .Joicon{
+    width: 25%;
+  }
+  .Console-screen{
+    min-height: auto;
+
+    gap: 20px;
+  }
+  .Screen-menus{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    min-height: auto;
+  }
+  .Joicon{
+    display: none;
+  }
+  .Screen-start{
+    height: 100%;
+  }
+}
+@media(max-width:790px){
+  .Screen-start h1{
+    font-size: 3em;
+  }
+}
+.Screen-menu{
+  width: calc(100% / 4);
+  min-height: 15.625rem;
+
+  margin: auto;
+  padding: .625rem;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: .625rem;
+
+  cursor: pointer;
+}
+@media(max-width:600px){
+  .Screen-menu{
+    width: 90%;
+  }
+  .Joicon{
+    width: 30%;
+  }
+  .Screen-levels h3{
+    font-size: 2em;
+  }
+}
+.Screen-menu:hover{
+  scale: 1.2;
+}
+.Menu-logo{
+  width: 100%;
+  min-height: 12.5rem;
+  background: #e0e0e0;
+  box-shadow:  .625rem .625rem 1.25rem #bebebe,
+              -0.625rem -0.625rem 1.25rem #ffffff;
+  border-radius: .625rem;
+}
+
+/* Wall */
+.wall{
+    width: 100%;
+    min-height: 12.5rem;
+
+    border-radius: .625rem;
+
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: repeat(34, 1fr);
+}
+.Screen-menu:hover .wall{
+  border: .1875rem solid blue;
+}
+.back_gray{
+    background-color: gray;
+}
+.back_dark_gray{
+    background-color: rgb(68, 68, 68);
+}
+
+/* Bomb */
+.Container-bomb{
+  width: 100%;
+  min-height: 12.5rem;
+  background-color: rgb(171, 171, 171);
+
+  border-radius: .625rem;
+
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: repeat(18, 1fr);
+}
+.Screen-menu:hover .Container-bomb{
+  border: .1875rem solid blue;
+}
+.Bomb-square{
+  width: 100%;
+}
+.back_black{
+  background-color: black;
+}
+.back_dark_gray{
+  background-color: rgb(64, 63, 63);
+}
+.back_l_gray{
+  background-color: rgb(113, 112, 112);
+}
+.back_gray{
+  background-color: rgb(90, 88, 88);
+}
+.back_orange{
+  background-color: orange;
+}
+.back_red{
+  background-color: red;
+}
+
+/* Circle */
+.circle{
+  width: 100%;
+  min-height: 12.5rem;
+  background-color: black;
+
+  border-radius: .625rem;
+
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+}
+.Screen-menu:hover .circle{
+  border: .1875rem solid blue;
+}
+.back_green_neon{
+  background-color: greenyellow;
+
+  box-shadow:  .625rem .625rem 1.875rem #bebebe,
+             -0.625rem -0.625rem 1.875rem #ffffff;
+}
+
+/* Mario */
+.Menu-logo--mario{
+    width: 100%;
+    min-height: 12.5rem;
+    background-color: lightgreen;
+
+    border-radius: .625rem;
+
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+}
+.Screen-menu:hover .Menu-logo--mario{
+  border: .1875rem solid blue;
+}
+.u-backRed{
+    background-color: red;
+}
+.u-backBlack{
+    background-color: black;
+}
+.u-backWhite{
+    background-color: white;
+}
+.u-backBeige{
+    background-color: bisque;
+}
+
+/* Levels */
+.Screen-levels{
+  width: 100%;
+  min-height: 33.75rem;
+  /* background-color: aqua; */
+
+  display: none;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+}
+/* Laberinto */
+.Laberinto-h3{
+  font-size: 4em;
+}
+.Laberinto-p{
+  width: 70%;
+  text-align: center;
+}
+.Levels-laberinto{
+  width: 80%;
+  background-color: gray;
+
+  padding: .625rem;
+
+  border-radius: .625rem;
+  border: .3125rem groove black;
+
+  display: none;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 3.125rem;
+}
+.Laberinto-ul{
+  width: 80%;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1.25rem;
+}
+.Laberinto-li{
+  width: calc(100% / 4);
+  min-height: 200px;
+}
+.Laberinto-logo{
+    width: 60%;
+    min-height: 200px;
+
+    margin: 0 auto 1.25rem;
+
+    display: grid;
+
+    cursor: pointer;
+}
+.Laberinto-logo:hover{
+  scale: 1.2;
+}
+.Laberinto-logo--uno{
+  grid-template-columns: repeat(6, 1fr);
+}
+.Laberinto-logo--dos,
+.Laberinto-logo--tres,
+.Laberinto-logo--cuatro{
+  grid-template-columns: repeat(7, 1fr);
+}
+.Laberinto-logo--backBlack{
+  background-color: black;
+}
+.Laberinto-logo--backGray{
+  background-color: lightgray;
+}
+/* Buscaminas */
+.Buscaminas-h3{
+  font-size: 4em;
+}
+.Buscaminas-p{
+  width: 70%;
+  text-align: center;
+}
+.Levels-buscaminas{
+  width: 80%;
+  background-color: gray;
+
+  padding: .625rem;
+
+  border-radius: .625rem;
+  border: .3125rem groove black;
+
+  display: none;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.875rem;
+}
+.Buscaminas-ul{
+  width: 80%;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1.25rem;
+}
+.Buscaminas-li{
+  width: calc(100% / 4);
+  min-height: 200px;
+}
+.Buscaminas-logo{
+    width: 60%;
+    min-height: 200px;
+
+    margin: 0 auto 1.25rem;
+
+    display: grid;
+
+    cursor: pointer;
+}
+.Buscaminas-logo:hover{
+  scale: 1.2;
+}
+.Buscaminas-logo--uno{
+  grid-template-columns: repeat(6, 1fr);
+}
+.Buscaminas-logo--dos,
+.Buscaminas-logo--tres,
+.Buscaminas-logo--cuatro{
+  grid-template-columns: repeat(7, 1fr);
+}
+.Buscaminas-logo--backBlack{
+  background-color: black;
+}
+.Buscaminas-logo--backGray{
+  background-color: lightgray;
+}
+/* tresEnRaya */
+.tresEnRaya-h3{
+  font-size: 4em;
+}
+.tresEnRaya-p{
+  width: 70%;
+  text-align: center;
+}
+.TresEnRaya-button{
+  padding: .625rem 1.25rem;
+  border-radius: .625rem;
+  background: rgb(84, 84, 84);
+  box-shadow: inset .5rem .5rem .75rem rgb(84, 84, 84),
+                inset -0.5rem -0.5rem .75rem rgb(51, 51, 51);
+}
+.TresEnRaya-button:active{
+  box-shadow: inset .3125rem .3125rem .625rem rgb(51, 51, 51),
+              inset -0.3125rem -0.3125rem .625rem rgb(84, 84, 84);
+}
+.Levels-tresEnRaya{
+  width: 80%;
+  background-color: gray;
+
+  padding: .625rem;
+
+  border-radius: .625rem;
+  border: .3125rem groove black;
+
+  display: none;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.875rem;
+}
+/* Mario */
+@media(max-width:880px){
+  .Screen-menu--mario{
+    display: none;
+  }
+}
+.Mario-h3{
+  font-size: 4em;
+}
+.Mario-p{
+  width: 70%;
+  text-align: center;
+}
+.Levels-mario{
+  width: 80%;
+  background-color: gray;
+
+  padding: .625rem;
+
+  border-radius: .625rem;
+  border: .3125rem groove black;
+
+  display: none;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 3.125rem;
+}
+.Mario-ul{
+  width: 80%;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1.25rem;
+}
+.Mario-li{
+  width: calc(100% / 4);
+  min-height: 200px;
+}
+.Mario-logo{
+    width: 60%;
+    min-height: 200px;
+
+    margin: 0 auto 1.25rem;
+
+    display: grid;
+
+    cursor: pointer;
+}
+.Mario-logo:hover{
+  scale: 1.2;
+}
+.Mario-logo--uno{
+  grid-template-columns: repeat(6, 1fr);
+}
+.Mario-logo--dos,
+.Mario-logo--tres,
+.Mario-logo--cuatro{
+  grid-template-columns: repeat(7, 1fr);
+}
+.Mario-logo--backBlack{
+  background-color: black;
+}
+.Mario-logo--backGray{
+  background-color: lightgray;
+}
+
+/* ------------------------------------------- */
+
+/* Joicon */
+.Joicon-add{
+  width: 100%;
+  min-height: 1.25rem;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+}
+.Add-container{
+  width: 1.875rem;
+  min-height: 1.875rem;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  cursor: pointer;
+}
+.Add-container--gray{
+  background-color: rgb(46, 46, 46);
+
+  box-shadow: .1875rem .1875rem .3125rem rgba(0, 0, 0, 0.5),
+    -0.0625rem -0.0625rem 0 rgba(255, 255, 255, 0.1);
+}
+.Add-container:active .Add-container--gray{
+  box-shadow: inset .125rem .125rem .3125rem rgba(0, 0, 0, 0.6),
+    inset -0.0625rem -0.0625rem .125rem rgba(255, 255, 255, 0.05);
+}
+.Joicon-home{
+  width: 100%;
+  min-height: 1.875rem;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+}
+.Home-but{
+  width: 30px;
+  min-height: 1.875rem;
+  background-color: rgb(46, 46, 46);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5),
+    -1px -1px 0px rgba(255, 255, 255, 0.1);
+  
+  border-radius: 50%;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  
+  cursor: pointer;
+}
+.Home-but svg{
+  fill: #4a4a4a;
+}
+.Home-but:active{
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.6),
+    inset -1px -1px 2px rgba(255, 255, 255, 0.05);
+}
+
+/* Footer */
+footer{
+  width: 100%;
+  background-color: black;
+
+  padding: 1.25rem;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.footer-info{
+  width: 80%;
+
+  color: lightgray;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+}
+.Info-information{
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: .3125rem;
+}
+
+/* Classes */
+
+.isOpen{
+  display: flex;
+}
+.isClosed{
+  display: none;
+}
+
+/* Keyframes */
+@keyframes gettingGray {
+  0%{
+    background-color: rgb(238, 238, 238);
+  }
+  100%{
+    background-color: rgb(197, 197, 197);
+  }
+}

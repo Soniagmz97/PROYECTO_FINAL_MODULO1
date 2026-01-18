@@ -1,0 +1,417 @@
+:root {
+  font-size : 100%;
+  font-family : system-ui, sans-serif;
+  scroll-behavior : smooth;
+}
+* , *::before , *::after {
+  margin : 0;
+  padding : 0;
+  border : 0;
+  box-sizing : border-box;
+  vertical-align : baseline;
+}
+*::before , *::after {
+  display : block;
+}
+img , picture , video , iframe , figure , canvas {
+  max-width : 100%;
+  display : block;
+  width : 100%;
+  height : initial;
+  object-fit : cover;
+  object-position : center center;
+}
+a {
+  display : block;
+  text-decoration : none;
+  color : inherit;
+  font :  inherit;
+}
+p a {
+  display : inline;
+}
+li , menu, summary {
+  list-style-type : none;
+}
+ol {
+  counter-reset : revert;
+}
+h1 , h2 , h3 , h4 , h5 , h6 , p , span , a , strong , blockquote , i , b , u , em , pre , code , mark , del {
+  font :  inherit;
+  line-height :  1em;
+  text-decoration :  none;
+  color : inherit;
+  overflow-wrap : break-word;
+  text-wrap : pretty;
+}
+mark {
+  background-color : transparent;
+}
+blockquote::before , blockquote::after , q::before , q::after {
+  content : none;
+}
+form , input , textarea , select , button , label {
+  font :  inherit;
+  hyphens : auto;
+  background-color : transparent;
+  color : inherit;
+  display : block;
+  appearance : none;
+}
+fieldset {
+  border : none;
+}
+::placeholder {
+  color : unset;
+}
+button , label {
+  cursor : pointer;
+}
+table , tr , td , th , tbody , thead , tfoot {
+  border-collapse : collapse;
+  border-spacing : 0;
+  font : inherit;
+}
+svg {
+  width : 100%;
+  height : initial;
+  display : block;
+  fill : currentColor;
+}
+body {
+  min-height : 100vh;
+  line-height : 1.5em;
+  color : inherit;
+  hyphens : auto;
+  -webkit-font-smoothing : antialiased;
+  -moz-osx-font-smoothing : grayscale;
+}
+
+/* Utilities */
+.u-bold{
+  font-weight: bold;
+}
+.u-color_blue{
+  color: blue;
+}
+.u-color_darkblue{
+  color: rgb(0, 0, 140);
+}
+.u-color_green{
+  color: green;
+}
+.u-color_red{
+  color: red;
+}
+.u-color_dark_red{
+  color: rgb(184, 2, 2);
+}
+.u-width100{
+  width: 100%;
+}
+.u-backRed{
+  background-color: red;
+}
+.u-backOrange{
+  background-color: orange;
+}
+
+/* General */
+body{
+  background-color: lightgray;
+
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+.Header-nav{
+  padding: .625rem;
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.Nav-arrow{
+  width: 15%;
+  min-height: 3.125rem;
+  /* background-color: blue; */
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: end;
+  gap: .3125rem;
+}
+.Arrow--left{
+  justify-content: start;
+}
+.Arrow--right{
+  justify-content: end;
+}
+.Arrow-svg{
+  width: 50%;
+  min-height: 3.125rem;
+}
+.home{
+    width: 3.125rem;
+    min-height: 3.125rem;
+    /* background-color: orange; */
+
+    display: grid;
+    grid-template-columns: repeat(18, 1fr);
+}
+.arrow-pixel{
+    width: 3.125rem;
+    min-height: 3.125rem;
+    /* background-color: lightblue; */
+
+    display: grid;
+    grid-template-columns: repeat(18, 1fr);
+}
+.u-back_lightgray{
+    background-color: black;
+}
+
+/* Container */
+.Container{
+    min-height: 100vh;
+
+    padding: 1.25rem 0;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    align-items: center;
+    gap: .9375rem;
+}
+.Container-title{
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: .625rem;
+}
+.Container-logo{
+  width: 2.5rem;
+  min-height: 2.5rem;
+}
+.Container-bomb{
+  min-height: 2.5rem;
+
+  display: grid;
+  grid-template-columns: repeat(18, 1fr);
+
+  cursor: pointer;
+}
+.Bomb-square--backBlack{
+  background-color: black;
+}
+.Bomb-square--backDarkGray{
+  background-color: rgb(64, 63, 63);
+}
+.Bomb-square--backLGray{
+  background-color: rgb(113, 112, 112);
+}
+.Bomb-square--backGray{
+  background-color: rgb(90, 88, 88);
+}
+.Container-h1{
+  font-size: 3em;
+  color: black;
+}
+.Container-subcontainer{
+    width: 55%;
+    min-height: 31.25rem;
+    background-color: rgb(166, 164, 164);
+
+    border: .625rem groove gray;
+
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+
+    position: relative;
+}
+.Subcontainer-square{
+  border: .125rem solid black;
+  background-color: lightgray;
+
+  position: relative;
+}
+.Subcontainer-span{
+  min-height: 100%;
+
+  display: none;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  z-index: 0;
+}
+.Subcontainer-cover{
+  min-height: 100%;
+  background-color: rgb(154, 154, 154);
+
+  cursor: pointer;
+
+  position: absolute;
+  z-index: 1;
+}
+.isClosed{
+  display: none;
+  transition: all .2s ease;
+}
+
+/* Lose */
+.Subcontainer-lose{
+  min-height: 100%;
+
+  display: none;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+}
+.Lose-explosion{
+  min-height: 70%;
+
+  display: none;
+  grid-template-columns: repeat(41, 1fr);
+
+  position: absolute;
+  z-index: 1;
+}
+.Explosion-yellow{
+    background-color: yellow;
+}
+.Lose-info{
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+
+  position: absolute;
+  z-index: 2;
+}
+.Lose-button{
+  border-radius: .625rem;
+
+  background: rgb(202, 0, 0);
+  box-shadow: inset .5rem .5rem .75rem red,
+                inset -0.5rem -0.5rem .75rem rgb(84, 0, 0);
+  color: lightgray;
+
+  padding: .625rem 1.25rem;
+}
+.Lose-button:active{
+  box-shadow: inset .3125rem .3125rem .625rem rgb(84, 0, 0),
+              inset -0.3125rem -0.3125rem .625rem red;
+}
+.Lose-h2{
+  text-align: center;
+  font-size: 2em;
+}
+
+/* Win */
+.Subcontainer-win{
+  min-height: 100%;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+}
+.Win-explosion{
+  min-height: 70%;
+
+  display: none;
+  grid-template-columns: repeat(41, 1fr);
+
+  position: absolute;
+  z-index: 1;
+}
+.Win-explosion--darkGreen{
+    background-color: darkgreen;
+}
+.Win-explosion--green{
+    background-color: green;
+}
+.Win-explosion--lGreen{
+    background-color: lightgreen;
+}
+.Win-info{
+  display: none;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.875rem;
+
+  position: absolute;
+  z-index: 2;
+}
+.Win-button{
+  border-radius: .625rem;
+
+  background: rgb(0, 99, 0);
+  box-shadow: inset .5rem .5rem .75rem green,
+                inset -0.5rem -0.5rem .75rem rgb(0, 58, 0);
+
+  color: lightgray;
+  padding: .625rem 1.25rem;
+}
+.Win-button:active{
+  box-shadow: inset .5rem .5rem .75rem rgb(0, 58, 0),
+                inset -0.5rem -0.5rem .75rem green;
+}
+.Win-h2{
+  text-align: center;
+  font-size: 2em;
+}
+
+
+.isOpen{
+  display: flex;
+}
+
+/* Lose explosion */
+.isExploted{
+  display: grid;
+}
+
+/* @medias */
+@media(max-width:137.5rem){
+  .Container-subcontainer{
+    width: 20%;
+  }
+}
+@media(max-width:106.25rem){
+  .Container-subcontainer{
+    width: 30%;
+  }
+}
+@media(max-width:75rem){
+  .Container-subcontainer{
+    width: 40%;
+  }
+}
+@media(max-width:53.125rem){
+  .Container-subcontainer{
+    width: 50%;
+  }
+}
+@media(max-width:43.75rem){
+  .Nav-arrow{
+    width: 40%;
+  }
+}
+@media(max-width:40.625rem){
+  .Container-subcontainer{
+    width: 80%;
+  }
+  .Container-h1{
+    font-size: 3em;
+  }
+}

@@ -1,0 +1,539 @@
+:root {
+  font-size : 100%;
+  font-family : system-ui, sans-serif;
+  scroll-behavior : smooth;
+}
+* , *::before , *::after {
+  margin : 0;
+  padding : 0;
+  border : 0;
+  box-sizing : border-box;
+  vertical-align : baseline;
+}
+*::before , *::after {
+  display : block;
+}
+img , picture , video , iframe , figure , canvas {
+  max-width : 100%;
+  display : block;
+  width : 100%;
+  height : initial;
+  object-fit : cover;
+  object-position : center center;
+}
+a {
+  display : block;
+  text-decoration : none;
+  color : inherit;
+  font :  inherit;
+}
+p a {
+  display : inline;
+}
+li , menu, summary {
+  list-style-type : none;
+}
+ol {
+  counter-reset : revert;
+}
+h1 , h2 , h3 , h4 , h5 , h6 , p , span , a , strong , blockquote , i , b , u , em , pre , code , mark , del {
+  font :  inherit;
+  line-height :  1em;
+  text-decoration :  none;
+  color : inherit;
+  overflow-wrap : break-word;
+  text-wrap : pretty;
+}
+mark {
+  background-color : transparent;
+}
+blockquote::before , blockquote::after , q::before , q::after {
+  content : none;
+}
+form , input , textarea , select , button , label {
+  font :  inherit;
+  hyphens : auto;
+  background-color : transparent;
+  color : inherit;
+  display : block;
+  appearance : none;
+}
+fieldset {
+  border : none;
+}
+::placeholder {
+  color : unset;
+}
+button , label {
+  cursor : pointer;
+}
+table , tr , td , th , tbody , thead , tfoot {
+  border-collapse : collapse;
+  border-spacing : 0;
+  font : inherit;
+}
+svg {
+  width : 100%;
+  height : initial;
+  display : block;
+  fill : currentColor;
+}
+body {
+  min-height : 100vh;
+  line-height : 1.5em;
+  color : inherit;
+  hyphens : auto;
+  -webkit-font-smoothing : antialiased;
+  -moz-osx-font-smoothing : grayscale;
+}
+
+/* Utilities */
+.u-bold{
+  font-weight: bold;
+}
+.u-backRed{
+  background-color: red;
+}
+.u-yellow{
+  background-color: yellow;
+}
+.u-orange{
+  background-color: orange;
+}
+.u-black{
+  background-color: black;
+}
+.u-white{
+  background-color: white;
+}
+.u-blue{
+  background-color: blue;
+}
+.u-gray{
+  background-color: gray;
+}
+.u-brown{
+  background-color: brown;
+}
+.u-green{
+  background-color: green;
+}
+.u-beige{
+  background-color: rgb(255, 210, 155);
+}
+.u-width100{
+  width: 100%;
+}
+.u-grid{
+  display: grid;
+}
+.u-flexCol{
+  display: flex;
+  flex-flow: column nowrap;
+}
+.u-flexRow{
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+/* Body */
+body{
+  background-color: black;
+}
+/* Header */
+header{
+  min-height: 10vh;
+}
+.Header-nav{
+  padding: .625rem;
+
+  justify-content: space-between;
+  align-items: center;
+}
+.Nav-arrow{
+  width: 15%;
+  min-height: 3.125rem;
+
+  justify-content: center;
+  align-items: end;
+  gap: .3125rem;
+}
+.Arrow--left{
+  justify-content: start;
+}
+.Arrow--right{
+  justify-content: end;
+}
+header span{
+  color: green;
+}
+.Arrow-svg{
+  width: 50%;
+  min-height: 3.125rem;
+}
+.home{
+    width: 3.125rem;
+    min-height: 3.125rem;
+
+    grid-template-columns: repeat(18, 1fr);
+}
+.arrow-pixel{
+    width: 3.125rem;
+    min-height: 3.125rem;
+
+    grid-template-columns: repeat(18, 1fr);
+}
+
+/* Main */
+.main-h1{
+  display: none;
+}
+.Container{
+    width: 100%;
+    min-height: 90vh;
+
+    padding: 0 .625rem;
+
+    justify-content: center;
+    align-items: center;
+}
+.Container-board{
+    min-height: 40.625rem;
+    background-color: lightblue;
+
+    border: .3125rem groove black;
+
+    grid-template-columns: repeat(9, 1fr);
+
+    position: relative;
+}
+.Board-cell{
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+/* Character */
+.Board-character{
+  width: 5rem;
+  height: 7.5rem;
+
+  border-radius: 50%;
+
+  justify-content: center;
+  align-items: end;
+  grid-column: 1;
+  grid-row: 4;
+
+  position: absolute;
+}
+
+/* Win */
+.Container-win{
+  min-height: 100%;
+
+  display: none;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+}
+.Win-info{
+  width: 30%;
+  background-color: lightgreen;
+
+  padding: 1.875rem;
+
+  text-align: center;
+
+  border: .3125rem groove green;
+  border-radius: .625rem;
+
+  justify-content: center;
+  align-items: center;
+  gap: 3.125rem;
+}
+.Win-h2{
+  font-size: 3em;
+}
+.Win-buttons{
+  justify-content: space-between;
+  align-items: center;
+}
+.Win-buttons button{
+  padding: .625rem 1.25rem;
+  border-radius: .625rem;
+  background: rgb(96, 255, 96);
+  box-shadow: inset .5rem .5rem .75rem rgb(96, 255, 96),
+                inset -0.5rem -0.5rem .75rem green;
+  color: green;
+}
+.Win-buttons button:active{
+  box-shadow: inset .3125rem .3125rem .625rem green,
+              inset -0.3125rem -0.3125rem .625rem rgb(96, 255, 96);
+}
+
+/* Lose */
+.Container-lose{
+  min-height: 100%;
+
+  display: none;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+}
+.Lose-info{
+  width: 30%;
+  background-color: lightcoral;
+
+  padding: 1.875rem;
+
+  text-align: center;
+
+  border: .3125rem groove red;
+  border-radius: .625rem;
+
+  justify-content: center;
+  align-items: center;
+  gap: 3.125rem;
+}
+.Lose-h2{
+  font-size: 3em;
+}
+.Lose-restart{
+  padding: .625rem 1.25rem;
+  border-radius: .625rem;
+  background: rgb(255, 96, 96);
+  box-shadow: inset .5rem .5rem .75rem rgb(255, 96, 96),
+                inset -0.5rem -0.5rem .75rem rgb(128, 0, 0);
+  color: rgb(128, 0, 0);
+}
+.Lose-restart:active{
+  box-shadow: inset .3125rem .3125rem .625rem rgb(128, 0, 0),
+              inset -0.3125rem -0.3125rem .625rem rgb(255, 96, 96);
+}
+
+/* isOpen */
+.isOpen{
+  display: flex;
+}
+
+/* Floor */
+.Board-floor{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(21, 1fr);
+}
+.Board-floor--l_green{
+  background-color: rgb(24, 183, 24);
+}
+.Board-floor--green{
+  background-color: rgb(0, 146, 0);
+}
+.Board-floor--d_green{
+  background-color: rgb(1, 108, 1);
+}
+.Board-floor--l_brown{
+  background-color: rgba(198, 109, 0, 0.93);
+}
+.Board-floor--brown{
+  background-color: rgba(163, 90, 0, 0.93);
+}
+.Board-floor--d_brown{
+  background-color: rgba(94, 52, 0, 0.93);
+}
+
+/* Bush */
+.Board-bush{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+}
+.Board-bush--lGreen{
+    background-color: lightgreen;
+}
+.Board-bush--green{
+    background-color: rgb(78, 208, 78);
+}
+.Board-bush--dGreen{
+    background-color: rgb(40, 134, 40);
+}
+
+/* Bomb */
+.Board-bomb{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+}
+.Board-bomb--brown{
+    background-color: rgba(199, 102, 38, 0.778);
+}
+
+/* Cloud */
+.Board-cloud{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(32, 1fr);
+}
+.Board-cloud--gray{
+    background-color: rgb(186, 185, 185);
+}
+.Board-cloud--white{
+    background-color: rgb(222, 222, 222);
+}
+
+/* Cube */
+.Board-cube{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+}
+
+/* Flag */
+.Board-flag{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(34, 1fr);
+
+    transform: scaleX(-1);
+}
+.Board-flag--gold{
+    background-color: goldenrod;
+}
+
+/* Mario Stop */
+.Character-mario_stop{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(18, 1fr);
+}
+
+/* Mario run */
+.Character-mario_run{
+    width: 100%;
+    min-height: 100%;
+    
+    display: none;
+    grid-template-columns: repeat(16, 1fr);
+}
+
+/* Visual */
+.isVisual{
+  display: grid;
+}
+
+/* Rotated */
+.isRotated{
+  transform: scaleX(-1);
+}
+
+/* Mario 2 */
+.Board-plant{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+}
+
+.Board-plant--animated{
+    animation: fire 2s infinite;
+}
+
+/* Para la realización de la siguiente animación se le solicitó ayuda a la IA de Google AI Studio */
+.Board-plant--animated:nth-child(14 of .Board-plant--animated) { animation-delay: 0s; }
+.Board-plant--animated:nth-child(13 of .Board-plant--animated) { animation-delay: 0s; }
+
+.Board-plant--animated:nth-child(12 of .Board-plant--animated) { animation-delay: 0.2s; }
+.Board-plant--animated:nth-child(11 of .Board-plant--animated) { animation-delay: 0.2s; }
+
+.Board-plant--animated:nth-child(10 of .Board-plant--animated) { animation-delay: 0.4s; }
+.Board-plant--animated:nth-child(9 of .Board-plant--animated) { animation-delay: 0.4s; }
+
+.Board-plant--animated:nth-child(8 of .Board-plant--animated) { animation-delay: 0.6s; }
+.Board-plant--animated:nth-child(7 of .Board-plant--animated) { animation-delay: 0.6s; }
+
+.Board-plant--animated:nth-child(6 of .Board-plant--animated) { animation-delay: 0.8s; }
+.Board-plant--animated:nth-child(5 of .Board-plant--animated) { animation-delay: 0.8s; }
+
+.Board-plant--animated:nth-child(4 of .Board-plant--animated) { animation-delay: 1s; }
+.Board-plant--animated:nth-child(3 of .Board-plant--animated) { animation-delay: 1s; }
+
+.Board-plant--animated:nth-child(2 of .Board-plant--animated) { animation-delay: 1.2s; }
+.Board-plant--animated:nth-child(1 of .Board-plant--animated) { animation-delay: 1.2s; }
+
+/* Keyframes */
+@keyframes fire {
+    0%{
+        background-color: red;
+        
+        border-radius: 50%;
+    }
+    20%{
+        background-color: transparent;
+    }
+}
+
+/* Mario 3 */
+.Board-canon{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+}
+.Board-bombMario{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(21, 1fr);
+}
+.Board-bombMario--backGray{
+    background-color: gray;
+}
+
+/* Mario 4 */
+.Board-ghost{
+    width: 100%;
+    min-height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(32, 1fr);
+
+    transform: scaleX(-1);
+}
+.Board-ghost--backDarkGray{
+    background-color: rgb(103, 103, 103);
+}
+.Board-ghost--backPink{
+    background-color: pink;
+}
+
+/* @medias */
+@media(max-width:1050px){
+  .Win-info{
+    width: 50%;
+  }
+  .Lose-info{
+    width: 50%;
+  }
+}
